@@ -42,9 +42,13 @@
 
 <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
 
-### 🔧 Tools
+### 🔧 Tools & IDEs
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm" />
+
+<br><br>
+
+`Notepad++` • `Code::Blocks`
 
 </div>
 
