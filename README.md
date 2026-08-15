@@ -1,102 +1,154 @@
-<h1 align="center">Hi 👋, I'm Ayat Sayed</h1>
+<div align="center">
 
-<h3 align="center">
-  Robotics Student | Software Development Enthusiast
-</h3>
+# 👋 Hi, I'm Ayat Sayed
 
-<p align="center">
-  🤖 Building • 💻 Learning • 🚀 Creating
-</p>
+### 🤖 Robotics Student &nbsp;•&nbsp; 💻 Software Developer in Progress &nbsp;•&nbsp; 🔐 Cybersecurity Learner
 
-## 👩🏻‍💻 About Me
+**Building · Learning · Creating**
 
-- 🎓 I'm a second-year Robotics student at Helwan National University.
-- 💻 Passionate about software development and programming.
-- 🤖 Interested in Robotics, Artificial Intelligence, and Software Engineering.
-- 🚀 I enjoy building projects, learning new technologies, and turning ideas into reality.
+<br>
 
-## 🛠️ Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:4c1d95&height=120&section=header" width="100%"/>
 
-### 💻 Programming Languages
-Python • C
-
-### 🌐 Web Development
-HTML • CSS • JavaScript • Bootstrap • jQuery
-
-### 🗄️ Databases
-SQL • MySQL • PostgreSQL
-
-### 🔧 Tools
-Git • GitHub • VS Code
-
-## 🌱 Currently Learning
-
-- Advanced Web Development
-- Bootstrap & jQuery
-- C++
-- Cybersecurity — SOC Level 1
-- Generative AI
-- Django
-
-## 🚀 Featured Projects
-
-## 🩸 Lifeline
-
-«An emergency support platform focused on first-aid guidance and blood donation assistance.
-🚧 Currently in development»
-
-Tech: HTML • CSS • JavaScript • Python • SQL
-
-## 🐍 Snake Game
-
-«A classic Snake Game developed with multiple versions, showing my progress through different iterations and improvements.»
-
-Tech: Python • JavaScript
-
-## 📡 Aircraft Radar Simulation
-
-«A Python-based radar visualization project designed to simulate aircraft detection and tracking.»
-
-Tech: Python
-
-## ❌⭕ Tic Tac Toe
-
-«An interactive Tic Tac Toe game built with JavaScript, focusing on game logic and user interaction.»
-
-Tech: HTML • CSS • JavaScript
-
-## 🧮 Calculator
-
-«A calculator project developed in both Python and JavaScript to practice programming logic and user interaction.»
-
-Tech: Python • JavaScript
+</div>
 
 ---
 
-## 🎨 Other Projects
+## 👩🏻‍💻 About Me
 
-- ❤️ Heart Drawing — A Python project that draws a heart with a message around it.
-- 🐢 Geometric Shapes — Geometric drawings created using Python's Turtle library.
-- 🌐 HTML Practice Website — A website created to practice HTML elements, including forms, tables, media, and headings.
-- 🌐 W3Schools HTML Simulation — A practice project recreating part of the W3Schools HTML experience.
+🎓 **Second-year Robotics student at Helwan National University**
 
-## 🌱 What I'm Exploring
+💻 Passionate about **software development and programming**
 
-- 🤖 Robotics & Software Development
-- 🔐 Cybersecurity — SOC Level 1
-- 🧠 Artificial Intelligence & Generative AI
-- 🌐 Advanced Web Development
-- 🐍 Python Development
-- 💻 Problem Solving & Programming
+🤖 Interested in **Robotics, Artificial Intelligence, and Software Engineering**
 
-🎯 My Goal
+🚀 I enjoy building projects, learning new technologies, and turning ideas into reality.
 
-«To keep learning, building real projects, and growing as a software developer while exploring the intersection of technology, robotics, and cybersecurity.»
+---
 
-## 🤝 Connect With Me
+## 🛠️ Tech Stack
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/yota-zhran-8962bb40b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,c" />
+
+### 🌐 Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,jquery" />
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,postgresql" />
+
+### 🔧 Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+</div>
+
+---
+
+## 🌱 Currently Learning
+
+<div align="center">
+
+`C++` &nbsp; `Advanced Web Development` &nbsp; `Django`
+
+`Generative AI` &nbsp; `Cybersecurity — SOC Level 1`
+
+</div>
+
+---
+
+# 🚀 Featured Projects
+
+<table>
+<tr>
+
+<td width="50%">
+
+### 🩸 Lifeline
+
+Emergency support platform focused on **first-aid guidance and blood donation assistance**.
+
+🚧 **Currently in development**
+
+**Tech:** HTML • CSS • JavaScript • Python • SQL
+
+</td>
+
+<td width="50%">
+
+### 🐍 Snake Game
+
+A classic Snake Game developed in **multiple versions**, showing progress through different iterations and improvements.
+
+**Tech:** Python • JavaScript
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+
+### 📡 Aircraft Radar Simulation
+
+A Python-based radar visualization project designed to simulate **aircraft detection and tracking**.
+
+**Tech:** Python
+
+</td>
+
+<td width="50%">
+
+### ❌⭕ Tic Tac Toe
+
+An interactive Tic Tac Toe game built with JavaScript, focusing on **game logic and user interaction**.
+
+**Tech:** HTML • CSS • JavaScript
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+
+### 🧮 Calculator
+
+A calculator project developed in both Python and JavaScript to practice **programming logic and user interaction**.
+
+**Tech:** Python • JavaScript
+
+</td>
+
+<td width="50%">
+
+### 🎨 Other Projects
+
+❤️ Heart Drawing — Python  
+🐢 Geometric Shapes — Python Turtle  
+🌐 HTML Practice Website  
+🌐 W3Schools HTML Simulation
+
+</td>
+
+</tr>
+</table>
+
+---
+
+## 💡 What I Love Building
+
+```text
+🤖 Robotics
+💻 Software
+🌐 Web Applications
+🧠 AI & Generative AI
+🔐 Cybersecurity
 </p>
